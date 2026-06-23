@@ -1,0 +1,16 @@
+Unrecognised atom: CSD 1127 N
+Unrecognised atom: CSD 1127 CA
+Unrecognised atom: CSD 1127 CB
+Unrecognised atom: CSD 1127 SG
+Unrecognised atom: CSD 1127 C
+Unrecognised atom: CSD 1127 O
+Unrecognised atom: CSD 1127 OD1
+Unrecognised atom: CSD 1127 OD2
+Unrecognised atom: CSD 1127 N
+Unrecognised atom: CSD 1127 CA
+Unrecognised atom: CSD 1127 CB
+Unrecognised atom: CSD 1127 SG
+Unrecognised atom: CSD 1127 C
+Unrecognised atom: CSD 1127 O
+Unrecognised atom: CSD 1127 OD1
+Unrecognised atom: CSD 1127 OD2
